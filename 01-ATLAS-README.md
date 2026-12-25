@@ -9,7 +9,7 @@ A model remembering a previous mistake is not the same thing as learning a gener
 ## Approach
 
 - Versioned experiments with predetermined success criteria and baseline/control comparisons.
-- Open-weight model inference on GPU notebooks, with a local controller and separate evidence checking.
+- Open-weight model inference and controlled GPU experiments in **Google Colab**, orchestrated from a local macOS controller with separate evidence checking.
 - Held-out task variations, explicit handling of truncated outputs and independent rescoring.
 - Engineering validation fixtures that distinguish reproducible results from plausible model explanations.
 
@@ -23,6 +23,6 @@ This is a useful negative result: wording-specific gains from an earlier experim
 
 Repeat a small, frozen synthetic benchmark on a compatible open-weight model and compare no-guidance and guidance conditions. Measure correctness, failures, latency and cost per correct result before exploring inference configuration or adaptation.
 
-**Technology:** Python, GPU notebooks, open-weight LLMs, evaluation harnesses and local experiment orchestration.
+**Technology:** Python, Google Colab GPU notebooks, macOS, open-weight LLMs, evaluation harnesses and local experiment orchestration.
 
 *Public summary; notebooks, raw model outputs, private evaluation artifacts and implementation are not public.*
