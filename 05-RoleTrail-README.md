@@ -1,17 +1,18 @@
-# RoleTrail | Human-governed multi-agent workflows
+# RoleTrail | AI-powered career intelligence and multi-agent job application orchestration
 
 [Back to portfolio](README.md) · **Status:** private working personal pilot; safety and reconciliation hardening underway
 
 ## Problem
 
-A multi-agent workflow can generate a convincing document and still fail at the final mile: duplicate execution, lost approval, wrong artifact, ambiguous receipt or a stalled handoff. RoleTrail explores how to make those states visible and recoverable.
+Job searching is a fragmented workflow: finding relevant opportunities, preparing tailored materials, coordinating the application, and keeping track of outcomes often happen across disconnected systems. RoleTrail brings those steps into a single AI-powered orchestration platform, with human oversight and a traceable decision history.
 
 ## Product
 
-- Native macOS workflow for discovering, reviewing and tailoring source-grounded application documents.
-- Owner approval of the exact document and intended action.
-- Agent handoff and outcome synchronization, with separate evidence for dispatch, processing and final confirmation.
-- A local privacy-oriented record, cost-aware model usage, safe status reconciliation and failure recovery.
+- **Career intelligence:** discover relevant opportunities, review role requirements and maintain a structured application pipeline.
+- **AI-assisted tailoring:** prepare source-grounded résumés and application materials for review.
+- **Multi-agent orchestration:** delegate approved application tasks to an assigned agent, with explicit ownership and safeguards against duplicate execution.
+- **Outcome intelligence:** synchronize agent reports and distinguish delivery, processing and employer confirmation.
+- **Trust and control:** owner approval of exact documents and actions, cost-aware model usage, privacy-oriented local records and recovery from ambiguous or stalled handoffs.
 
 ## Evidence and boundaries
 
