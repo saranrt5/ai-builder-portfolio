@@ -10,7 +10,7 @@ I combine product strategy, hands-on experimentation, evidence-led engineering a
 
 1. [**ATLAS**](01-ATLAS-README.md) — Open-weight model evaluation, memory and independent engineering validation.
 2. [**BotSheild**](02-BotSheild-README.md) — ML-driven checkout fraud and bot-risk decisioning.
-3. [**F1 TrackStrat**](03-F1-TrackStrat-README.md) — Native race strategy and uncertainty-aware forecasting.
+3. [**F1 TrackStrat**](03-F1-TrackStrat-README.md) — Native race strategy, uncertainty-aware forecasting and interactive 3D CFD research.
 4. [**ML Trader**](04-ML-Trader-README.md) — Time-series research and paper-trading simulation.
 5. [**RoleTrail**](05-RoleTrail-README.md) — AI-powered career intelligence and multi-agent job application orchestration platform.
 6. [**Price Pulse**](06-Price-Pulse-README.md) — Precision-first price intelligence and buy/wait decisions.
