@@ -19,6 +19,10 @@ An earlier v0.7.1 internal replay report covered **92 races** and reported zero 
 
 The current simulation and live integrations require additional independent validation; the latest build is still in development.
 
+## Current research milestone — December 27, 2026
+
+Recent replay work focuses on separating a real stop from delayed tyre-feed evidence. The latest reported candidate comparison covered **2,749 delayed tyre records** and reported zero premature hold releases at a two-lap checkpoint; several edge cases remain open. Related cooling-flow and garage work has advanced, but independent physical validation is incomplete. The merged candidate has not cleared release verification. Next: test the exact revision on held-out replay scenarios and verify numerical pressure/wake behaviour before release or live use.
+
 ## Next experiment
 
 Test small GPU-assisted surrogate models for engineering exploration using appropriate public benchmark cases and separately held-out reference data. A model must show convergence, physical consistency and error against a reference before a visually persuasive result is treated as an engineering measurement.
