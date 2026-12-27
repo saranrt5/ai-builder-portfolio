@@ -17,6 +17,10 @@ Retail promotions can be misleading, and excessive alerts destroy trust. A consu
 
 A deterministic baseline provides a stable comparison for later forecasting models. The important measures are precision of real-drop notifications, missed meaningful drops, uncertainty, cold-start behaviour and user alert fatigue. No claim of a validated revenue uplift or production-scale adoption is made.
 
+## Current research milestone — December 27, 2026
+
+The latest main application work includes native mobile screenshot preparation. A companion catalog descriptor and ongoing price-integrity review support clearer alert and product data semantics. These are development milestones, not evidence of deployed checkout or forecasting quality. Next: establish a real-drop precision and cold-start baseline, then compare probabilistic forecasting against simpler reference-price and seasonal methods.
+
 ## Next experiment
 
 Run a controlled forecast/calibration study on synthetic or permitted price histories. Compare simple seasonality and historical-reference baselines with a compatible open forecasting model, measuring alert precision, useful lead time, cost and uncertainty.
