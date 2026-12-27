@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Saran Ravindranath — AI Builder Portfolio</title>
+<desc id="desc">Senior product leader and independent builder. Eight active projects and five selected upcoming projects.</desc>
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e1421"/><stop offset="1" stop-color="#131c2f"/></linearGradient>
+  <clipPath id="clip"><rect x="0" y="0" width="1200" height="320" rx="20"/></clipPath>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7891bb" stroke-opacity=".09" stroke-width="1"/></pattern>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="320" fill="url(#panel)"/>
+<rect x="778" width="422" height="320" fill="url(#grid)"/>
+<path d="M755 320V0 M775 0V320" stroke="#4c648d" stroke-opacity=".22"/>
+<path d="M0 0H480" stroke="#68d9df" stroke-width="4"/><path d="M480 0H1200" stroke="#1f2b42" stroke-width="4"/>
+<g transform="translate(875 154)" fill="none">
+  <circle r="110" stroke="#4d628b" stroke-opacity=".58"/>
+  <circle r="83" stroke="#54779b" stroke-opacity=".66" stroke-dasharray="5 7"/>
+  <circle r="53" stroke="#63dbdf" stroke-opacity=".68"/>
+  <path d="M-110 0H110 M0 -110V110" stroke="#647ba5" stroke-opacity=".38" stroke-dasharray="3 5"/>
+  <path d="M-78 -78 A110 110 0 0 1 78 -78 M78 78 A110 110 0 0 1 -78 78" stroke="#6de2e4" stroke-width="3"/>
+  <path d="M-18 -19H18L32 0 18 19H-18L-32 0Z" fill="#172b40" stroke="#73dce1" stroke-width="1.5"/>
+  <circle cx="-78" cy="-78" r="5" fill="#72e0e3"/><circle cx="83" cy="0" r="4" fill="#b0a2eb"/><circle cx="-53" cy="0" r="4" fill="#f3c77b"/><circle cx="0" cy="83" r="5" fill="#72e0e3"/>
+  <path d="M110 0H150" stroke="#6c88af" stroke-width="1.5"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="52" y="56" font-size="17" font-weight="700" letter-spacing="3.7" fill="#74dbe0">INDEPENDENT PRODUCT &amp; AI RESEARCH</text>
+<text x="49" y="118" font-size="54" font-weight="700" letter-spacing="-1.7" fill="#f4f6fa">Saran Ravindranath</text>
+<text x="52" y="161" font-size="23" fill="#b9c9dd">Senior Product Leader · AI/ML &amp; Emerging Technologies</text>
+<text x="52" y="198" font-size="19" fill="#8fa3bf">Building evidence-led, future-facing products.</text>
+<path d="M52 226H704" stroke="#394963" stroke-width="1"/>
+<text x="52" y="263" font-weight="700" font-size="24" fill="#f2f6fa">15+ YEARS</text>
+<text x="52" y="285" font-size="12" letter-spacing="1.4" fill="#a3b6cc">PRODUCT EXPERIENCE</text>
+<text x="275" y="263" font-weight="700" font-size="24" fill="#f2f6fa">8 ACTIVE</text>
+<text x="275" y="285" font-size="12" letter-spacing="1.4" fill="#a3b6cc">RESEARCH PROJECTS</text>
+<text x="490" y="263" font-weight="700" font-size="24" fill="#f2f6fa">5 UPCOMING</text>
+<text x="490" y="285" font-size="12" letter-spacing="1.4" fill="#a3b6cc">PUBLIC DIRECTIONS</text>
+<text x="1041" y="153" fill="#6de2e4" font-size="21" font-weight="700">SR</text>
+<text x="1041" y="174" fill="#a3b6cc" font-size="11" letter-spacing="1.7">STUDIO</text>
+</g>
+</g><rect x=".5" y=".5" width="1199" height="319" rx="20" fill="none" stroke="#344459"/>
+</svg>
