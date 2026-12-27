@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="138" viewBox="0 0 520 138" role="img" aria-label="Price Pulse — PRICE INTELLIGENCE">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#8ea6c1" stroke-opacity=".08"/></pattern></defs>
+<rect x=".5" y=".5" width="519" height="137" rx="11" fill="#111927" stroke="#2c3d55"/>
+<rect x="318" y="1" width="200" height="136" rx="10" fill="url(#grid)"/>
+<path d="M1 27V8Q1 1 9 1H87" stroke="#e5c47f" stroke-width="3" fill="none"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="20" y="32" fill="#e5c47f" font-size="13" font-weight="700" letter-spacing="1.8">06 / PRICE INTELLIGENCE</text><text x="20" y="78" fill="#f3f6fb" font-size="33" font-weight="700" letter-spacing="-.6">Price Pulse</text><text x="20" y="110" fill="#9cafc6" font-size="13" font-weight="600" letter-spacing="1.5">PROJECT OVERVIEW  →</text></g>
+<g fill="none" stroke="#e5c47f" stroke-width="2"><path d="M344 47l46-23 59 22v38l-45 29-60-24Z" fill="#292a2d"/><circle cx="360" cy="52" r="4"/><path d="M369 77h17l7-13 10 25 12-17h16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M449 46l21-9v30l-21 17m-45 29v-13" stroke-opacity=".55"/></g>
+</svg>
