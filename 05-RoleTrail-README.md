@@ -18,6 +18,10 @@ Job searching is a fragmented workflow: finding relevant opportunities, preparin
 
 A controlled end-to-end production pilot demonstrated that a user-approved application could reach an external filing agent, receive employer portal confirmation and return an outcome. That did not establish complete production readiness: status reconciliation and recovery cases are still being hardened and broader filing is held pending validation. One successful handoff is not proof of reliability at scale.
 
+## Current research milestone — December 27, 2026
+
+A recent local release was installed and its signing verified after a reliability-hardening cycle. The project reports **772 local checks and two additional browser fixtures**, with two optional tests skipped. An independently reviewed cloud workflow plan remains in design review (seven of fifteen findings covered, eight partial). This does not establish live deployment readiness. Next: prove safe recovery, ownership, duplicate prevention and outcome reconciliation in synthetic end-to-end tests before any broader filing. The existing filing hold remains in effect.
+
 ## Next experiment
 
 Create synthetic requests, mock forms and receipts; compare compatible open-model document generation and agent decision configurations. Measure factual faithfulness, duplicate-execution prevention, exact-artifact preservation, correct outcome classification, abstention and cost. No personal application data is needed for the benchmark.
