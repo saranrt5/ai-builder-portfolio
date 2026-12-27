@@ -1,34 +1,45 @@
 # Saran Ravindranath | AI Builder Portfolio
 
-**Senior Product Leader | AI/ML & Emerging Technologies | Independent Builder**
+![Saran Ravindranath — Senior Product Leader in AI/ML and emerging technologies; 15+ years of product experience, 8 active projects, 5 upcoming research directions.](assets/portfolio-cover.svg)
 
-I'm Saran Ravindranath, a senior product leader with 15+ years of experience across enterprise platforms, payments, commerce and AI-enabled products. I’m building forward-looking, dynamic products that turn emerging AI capabilities into practical experiences, from intelligent agent workflows and predictive models to interactive race-engineering environments.
+**Senior Product Leader · AI/ML & Emerging Technologies · Independent Builder**
 
-I combine product strategy, hands-on experimentation, evidence-led engineering and responsible automation to explore what the next generation of software can do. This documentation-only portfolio highlights eight active projects, their current maturity, measured experiments and next steps, alongside selected future research directions. Implementation and private data remain confidential.
+I bring 15+ years of product leadership across enterprise platforms, commerce and payments to hands-on AI research. My work explores how emerging technologies can become useful, accountable products: intelligent agents, predictive systems, and interactive engineering environments.
+
+[Active projects](#active-projects) · [Upcoming projects](#upcoming-projects) · [Engineering philosophy](#engineering-philosophy)
 
 ## Active projects
 
-1. [**ATLAS**](01-ATLAS-README.md) — Open-weight model evaluation, memory and independent engineering validation.
-2. [**BotSheild**](02-BotSheild-README.md) — ML-driven checkout fraud and bot-risk decisioning.
-3. [**F1 TrackStrat**](03-F1-TrackStrat-README.md) — Native race strategy, uncertainty-aware forecasting and interactive 3D CFD research.
-4. [**ML Trader**](04-ML-Trader-README.md) — Time-series research and paper-trading simulation.
-5. [**RoleTrail**](05-RoleTrail-README.md) — AI-powered career intelligence and multi-agent job application orchestration platform.
-6. [**Price Pulse**](06-Price-Pulse-README.md) — Precision-first price intelligence and buy/wait decisions.
-7. [**MARK**](07-MARK-README.md) — Context-aware meeting intelligence.
-8. [**APEX PitWall**](08-APEX-PitWall-README.md) — Race engineering, telemetry and interactive simulation.
+Explore each project’s problem, approach, latest measured results, limitations and next milestone. The eight linked READMEs are the detailed portfolio; this page is the overview.
+
+| **01 · ATLAS** | **02 · BotSheild** |
+| :--- | :--- |
+| **AI research · Validation**<br>Open-weight model assessment, memory, and independent verification. Controlled Google Colab experiments.<br>[Explore ATLAS →](01-ATLAS-README.md) | **Commerce AI · Validation**<br>ML-driven checkout fraud and bot-risk decisioning, evaluated on synthetic commerce scenarios.<br>[Explore BotSheild →](02-BotSheild-README.md) |
+| **03 · F1 TrackStrat** | **04 · ML Trader** |
+| **Engineering · Validation**<br>Native race strategy, uncertainty-aware forecasting, interactive 3D CFD and wake research.<br>[Explore F1 TrackStrat →](03-F1-TrackStrat-README.md) | **Time-series ML · Validation**<br>Chronological model evaluation and paper-trading simulation. No live trading.<br>[Explore ML Trader →](04-ML-Trader-README.md) |
+| **05 · RoleTrail** | **06 · Price Pulse** |
+| **Agent orchestration · Validation hold**<br>AI-powered career intelligence and multi-agent job application orchestration.<br>[Explore RoleTrail →](05-RoleTrail-README.md) | **Consumer intelligence · Prototype**<br>Precision-first price monitoring, forecasting research and buy/wait decisions.<br>[Explore Price Pulse →](06-Price-Pulse-README.md) |
+| **07 · MARK** | **08 · APEX PitWall** |
+| **Meeting intelligence · Prototype**<br>Context-aware, evidence-linked meeting recall and private suggestions.<br>[Explore MARK →](07-MARK-README.md) | **Motorsport engineering · Validation hold**<br>Race telemetry, interactive garage and engineering-focused simulation research.<br>[Explore APEX PitWall →](08-APEX-PitWall-README.md) |
+
+> **Readiness, not live execution.** These labels describe development maturity. Test counts, research results and release constraints are detailed in each project’s README.
 
 ## Upcoming projects
 
-Five research and product ideas under consideration. These are planned directions, not shipped functionality.
+Five selected product and research directions under consideration. These are concepts, not shipped functionality.
 
-1. **Customer Funnel Drop-Off Reduction** — Research customer journey friction and test ways to improve conversion across funnel stages.
-2. **ApexLine** — Explore racing-line simulation and future integration with F1 TrackStrat.
-3. **Deep-Research Agent + Evaluation Harness** — Evaluate research-agent report quality, grounding, latency and cost.
-4. **RegBook RAG** — Explore version-aware, source-grounded retrieval of motorsport regulations.
-5. **Adaptive Harness Layer — LLM Gateway** — Explore model routing, fallbacks and coordinated agent workflows across use cases.
+| Project | Research direction |
+| :--- | :--- |
+| **01 · Customer Funnel Drop-Off Reduction** | Investigate customer journey friction and test conversion improvements. |
+| **02 · ApexLine** | Explore racing-line simulation and possible F1 TrackStrat integration. |
+| **03 · Deep-Research Agent + Evaluation Harness** | Measure report quality, grounding, latency and cost. |
+| **04 · RegBook RAG** | Explore version-aware, source-grounded motorsport regulation retrieval. |
+| **05 · Adaptive Harness Layer — LLM Gateway** | Explore model routing, fallbacks and coordinated agent workflows. |
 
-## Engineering principles
+## Engineering philosophy
 
-Baseline first. Measure failures as well as successes. Keep human authorization and privacy central. Separate simulated findings from production evidence. Evaluate open-weight models, latency and compute cost before pursuing scale.
+| **Product** | **Evidence** | **Responsibility** |
+| :--- | :--- | :--- |
+| Define the problem, measurable outcome and user journey first. | Compare against baselines, preserve negative results and validate before scaling. | Keep privacy, explicit human authorization and uncertainty at the center. |
 
-*Portfolio snapshot: December 27, 2026. Results are internal project-reported measurements; no implementation source, credentials or private datasets are published here.*
+*Last project evidence update: December 27, 2026. Documentation only. Source code, credentials and private datasets are not published here. Simulated or internal results are not production-performance claims.*
