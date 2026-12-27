@@ -19,6 +19,10 @@ The December 16, 2026 macOS verification report records **75/75 Swift tests**, *
 
 These are engineering and research results, not profitability claims or investment advice. Live brokerage execution is not part of this portfolio's experiment plan.
 
+## Current research milestone — December 27, 2026
+
+The paper simulator preserves open historical calls when a symbol leaves the watchlist, preventing selective loss of forward evaluation evidence. Broker integration remains research-only and no broker has been selected for live execution. A chronological out-of-sample evaluation is planned; no new holdout or profitability result has been established. The earlier verified test counts remain the engineering baseline.
+
 ## Next experiment
 
 Compare open time-series models and simpler statistical baselines on a fixed chronological holdout of permitted market data. Track prediction quality, stability, cost-aware paper results and out-of-sample uncertainty. Reject models that only improve in-sample scores.
