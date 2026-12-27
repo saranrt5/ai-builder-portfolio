@@ -12,12 +12,48 @@ I bring 15+ years of product leadership across enterprise platforms, commerce an
 
 Eight active projects spanning model evaluation, commerce AI, agent orchestration, and interactive engineering. Click each project to see its goals, approach, reported measurements, known limitations and next milestone.
 
-| **Project portfolio** | **Project portfolio** |
-| :--- | :--- |
-| [![ATLAS — MODEL EVALUATION](assets/project-atlas.svg)](01-ATLAS-README.md)<br>**[ATLAS](01-ATLAS-README.md)** · Research · Validation<br>Controlled open-weight model experiments and independent engineering verification in Google Colab.<br>**Evidence:** 564/564 offline regression tests reported. | [![BotSheild — COMMERCE RISK](assets/project-botsheild.svg)](02-BotSheild-README.md)<br>**[BotSheild](02-BotSheild-README.md)** · Research · Validation<br>ML-driven checkout fraud and bot-risk decisioning on synthetic commerce scenarios.<br>**Evidence:** Multi-seed simulation and rollback evaluations. |
-| [![F1 TrackStrat — CFD & RACE STRATEGY](assets/project-f1-trackstrat.svg)](03-F1-TrackStrat-README.md)<br>**[F1 TrackStrat](03-F1-TrackStrat-README.md)** · Research · Validation<br>Native race strategy, replay and interactive 3D CFD with aerodynamic research.<br>**Evidence:** 23/23 exploratory CFD jobs completed. | [![ML Trader — TIME-SERIES RESEARCH](assets/project-ml-trader.svg)](04-ML-Trader-README.md)<br>**[ML Trader](04-ML-Trader-README.md)** · Research · Validation<br>Chronological evaluation, uncertainty-aware forecasting and paper trading only.<br>**Evidence:** 75/75 Swift + 16/16 Python tests reported. |
-| [![RoleTrail — CAREER INTELLIGENCE](assets/project-roletrail.svg)](05-RoleTrail-README.md)<br>**[RoleTrail](05-RoleTrail-README.md)** · Personal pilot · Validation hold<br>AI-powered career intelligence and human-governed multi-agent application orchestration.<br>**Evidence:** One confirmed end-to-end production pilot. | [![Price Pulse — PRICE INTELLIGENCE](assets/project-price-pulse.svg)](06-Price-Pulse-README.md)<br>**[Price Pulse](06-Price-Pulse-README.md)** · Prototype<br>Price-history monitoring and precision-first buy/wait guidance.<br>**Evidence:** Native prototype · forecast calibration pending. |
-| [![MARK — MEETING INTELLIGENCE](assets/project-mark.svg)](07-MARK-README.md)<br>**[MARK](07-MARK-README.md)** · Prototype<br>Evidence-linked private meeting recall and context-aware suggestions.<br>**Evidence:** 13 synthetic prototype checks reported. | [![APEX PitWall — RACE ENGINEERING](assets/project-apex-pitwall.svg)](08-APEX-PitWall-README.md)<br>**[APEX PitWall](08-APEX-PitWall-README.md)** · Research · Validation hold<br>Race telemetry, replay and an interactive garage for engineering trade-offs.<br>**Evidence:** 92-race historical replay report. |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="01-ATLAS-README.md"><img src="assets/project-atlas.svg" alt="ATLAS — MODEL EVALUATION" width="520" /></a>
+      <p><strong><a href="01-ATLAS-README.md">ATLAS</a></strong> · Research · Validation<br />Controlled open-weight model experiments and independent engineering verification in Google Colab.<br /><strong>Evidence:</strong> 564/564 offline regression tests reported.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="02-BotSheild-README.md"><img src="assets/project-botsheild.svg" alt="BotSheild — COMMERCE RISK" width="520" /></a>
+      <p><strong><a href="02-BotSheild-README.md">BotSheild</a></strong> · Research · Validation<br />ML-driven checkout fraud and bot-risk decisioning on synthetic commerce scenarios.<br /><strong>Evidence:</strong> Multi-seed simulation and rollback evaluations.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="03-F1-TrackStrat-README.md"><img src="assets/project-f1-trackstrat.svg" alt="F1 TrackStrat — CFD &amp; RACE STRATEGY" width="520" /></a>
+      <p><strong><a href="03-F1-TrackStrat-README.md">F1 TrackStrat</a></strong> · Research · Validation<br />Native race strategy, replay and interactive 3D CFD with aerodynamic research.<br /><strong>Evidence:</strong> 23/23 exploratory CFD jobs completed.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="04-ML-Trader-README.md"><img src="assets/project-ml-trader.svg" alt="ML Trader — TIME-SERIES RESEARCH" width="520" /></a>
+      <p><strong><a href="04-ML-Trader-README.md">ML Trader</a></strong> · Research · Validation<br />Chronological evaluation, uncertainty-aware forecasting and paper trading only.<br /><strong>Evidence:</strong> 75/75 Swift + 16/16 Python tests reported.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="05-RoleTrail-README.md"><img src="assets/project-roletrail.svg" alt="RoleTrail — CAREER INTELLIGENCE" width="520" /></a>
+      <p><strong><a href="05-RoleTrail-README.md">RoleTrail</a></strong> · Personal pilot · Validation hold<br />AI-powered career intelligence and human-governed multi-agent application orchestration.<br /><strong>Evidence:</strong> One confirmed end-to-end production pilot.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="06-Price-Pulse-README.md"><img src="assets/project-price-pulse.svg" alt="Price Pulse — PRICE INTELLIGENCE" width="520" /></a>
+      <p><strong><a href="06-Price-Pulse-README.md">Price Pulse</a></strong> · Prototype<br />Price-history monitoring and precision-first buy/wait guidance.<br /><strong>Evidence:</strong> Native prototype · forecast calibration pending.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="07-MARK-README.md"><img src="assets/project-mark.svg" alt="MARK — MEETING INTELLIGENCE" width="520" /></a>
+      <p><strong><a href="07-MARK-README.md">MARK</a></strong> · Prototype<br />Evidence-linked private meeting recall and context-aware suggestions.<br /><strong>Evidence:</strong> 13 synthetic prototype checks reported.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="08-APEX-PitWall-README.md"><img src="assets/project-apex-pitwall.svg" alt="APEX PitWall — RACE ENGINEERING" width="520" /></a>
+      <p><strong><a href="08-APEX-PitWall-README.md">APEX PitWall</a></strong> · Research · Validation hold<br />Race telemetry, replay and an interactive garage for engineering trade-offs.<br /><strong>Evidence:</strong> 92-race historical replay report.</p>
+    </td>
+  </tr>
+</table>
 
 > **Evidence, not hype.** The metrics above are scoped to their reported experiments. Research and maturity labels are not live execution or production performance claims.
 
