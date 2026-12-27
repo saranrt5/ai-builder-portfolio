@@ -27,6 +27,10 @@ The Model Lab includes an interactive 3D garage and wind tunnel for comparing ae
 - A separate advance-warning test lost timely notices on another race, so the proposed warning remained disabled. Detection is not the same as prediction.
 - The preview preserves the prior alert configuration until a new approach clears its evidence gates.
 
+## Current research milestone — December 27, 2026
+
+The latest backend research cycle completed **23/23 exploratory CFD jobs** across tyre and vehicle studies. A separate stricter eight-configuration gap-flow qualification has **1/8 independently verified**; three configurations remain rejected by geometry checks. Completion of the exploratory queue does not establish aerodynamic accuracy. The new inspector remains gated pending the complete verification set. Next: resolve geometry and numerical sensitivity, complete controlled reference comparisons, and validate independently before promoting the simulation outputs.
+
 ## Next experiment
 
 Compare probabilistic forecasting and anomaly detection models on held-out comparable stints. Investigate how calibrated intervals behave around regime changes and incomplete data before considering any new warning. Track accuracy, recall, false alarms and cost independently. For CFD, benchmark against suitable public aerodynamic reference cases, refine grid and time-step convergence, and verify pressure and wake measurements before drawing performance conclusions.
