@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="142" viewBox="0 0 520 142" role="img" aria-label="Customer Funnel Drop-Off Reduction — proposed research">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#8ea6c1" stroke-opacity=".08"/></pattern></defs>
+<rect x=".5" y=".5" width="519" height="141" rx="11" fill="#111927" stroke="#2c3d55"/>
+<rect x="316" y="1" width="203" height="140" rx="10" fill="url(#grid)"/>
+<path d="M1 27V8Q1 1 9 1H74" stroke="#68d9df" stroke-width="3" fill="none"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="20" y="31" fill="#68d9df" font-size="13" font-weight="700" letter-spacing="1.6">01 / PREDICTIVE &amp; CAUSAL ML</text>
+<text x="20" y="66" fill="#f3f6fb" font-size="26" font-weight="700" letter-spacing="-.45">Customer Funnel</text><text x="20" y="95" fill="#f3f6fb" font-size="26" font-weight="700" letter-spacing="-.45">Drop-Off Reduction</text>
+<text x="20" y="124" fill="#9cafc6" font-size="12" font-weight="600" letter-spacing="1.5">PROPOSED RESEARCH</text></g>
+<g fill="none" stroke="#68d9df" stroke-width="2.2" stroke-linejoin="round"><path d="M350 27h115l-22 23h-71ZM372 55h71l-18 19h-35ZM390 80h35v19l-17 9-18-9Z" fill="#183040"/><path d="M465 43h19m-41 20h23m-41 26h23" stroke-opacity=".75" stroke-dasharray="3 4"/><circle cx="484" cy="43" r="4" fill="#68d9df"/><circle cx="466" cy="63" r="4" fill="#68d9df"/><circle cx="448" cy="89" r="4" fill="#68d9df"/></g>
+</svg>
