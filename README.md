@@ -59,15 +59,32 @@ Eight active projects spanning model evaluation, commerce AI, agent orchestratio
 
 ## Upcoming research
 
-Five public concepts under consideration. These are planned directions, not shipped capabilities.
+Five selected AI/ML research concepts. Each is a proposed direction with a testable research question and evaluation criteria; no implementation or outcome is claimed.
 
-| Direction | Problem to explore |
-| :--- | :--- |
-| **01 · Customer Funnel Drop-Off Reduction** | Investigate customer journey friction and test conversion improvements. |
-| **02 · ApexLine** | Explore racing-line simulation and future F1 TrackStrat integration. |
-| **03 · Deep-Research Agent + Evaluation Harness** | Measure report quality, grounding, latency and cost. |
-| **04 · RegBook RAG** | Explore version-aware, source-grounded motorsport regulation retrieval. |
-| **05 · Adaptive Harness Layer — LLM Gateway** | Explore model routing, fallbacks and coordinated agent workflows. |
+<table width="100%">
+  <tr>
+    <td width="40%" valign="top"><img src="assets/research-customer-funnel.svg" alt="Customer Funnel Drop-Off Reduction — proposed research" width="520" /></td>
+    <td width="60%" valign="top"><strong>Customer Funnel Drop-Off Reduction</strong><br />Identify which customer journeys lose momentum and estimate which interventions could help conversion.<br /><br /><strong>Proposed AI/ML:</strong> Event-sequence modeling, survival analysis, calibrated propensity models and causal uplift estimation. Validate intervention effects through randomized experiments rather than confusing correlation with causality.<br /><strong>Evaluation:</strong> Drop-off prediction calibration, stage-level recall, controlled conversion uplift and false-positive/friction checks.</td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top"><img src="assets/research-apexline.svg" alt="ApexLine — proposed research" width="520" /></td>
+    <td width="60%" valign="top"><strong>ApexLine</strong><br />Explore optimal racing-line and pace trade-offs within a circuit simulation, with a possible F1 TrackStrat integration.<br /><br /><strong>Proposed AI/ML:</strong> Constrained trajectory optimization, physics-informed surrogate regression and uncertainty-aware scenario comparison using simulated circuit and tyre conditions.<br /><strong>Evaluation:</strong> Lap-time delta versus optimization baseline, numerical feasibility, trajectory consistency and held-out track generalization.</td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top"><img src="assets/research-deep-research.svg" alt="Deep-Research Agent + Evaluation Harness — proposed research" width="520" /></td>
+    <td width="60%" valign="top"><strong>Deep-Research Agent + Evaluation Harness</strong><br />Make research agents more accountable by measuring their ability to retrieve, assess and synthesize source-grounded evidence.<br /><br /><strong>Proposed AI/ML:</strong> LLM planning and tool orchestration, hybrid information retrieval, reranking and structured citation verification; judge-assisted evaluation calibrated on human-reviewed examples.<br /><strong>Evaluation:</strong> Citation support and coverage, factual precision, synthesis completeness, latency and cost per acceptable report.</td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top"><img src="assets/research-regbook-rag.svg" alt="RegBook RAG — proposed research" width="520" /></td>
+    <td width="60%" valign="top"><strong>RegBook RAG</strong><br />Retrieve the applicable motorsport regulation at a given point in time and justify an interpretation with the correct source revision.<br /><br /><strong>Proposed AI/ML:</strong> Version-aware retrieval-augmented generation (RAG), lexical and embedding search, semantic reranking, metadata filters and citation-grounded responses with abstention.<br /><strong>Evaluation:</strong> Retrieval recall@k, citation correctness, temporal-version accuracy and abstention when source evidence is insufficient.</td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top"><img src="assets/research-adaptive-gateway.svg" alt="Adaptive Harness Layer — LLM Gateway — proposed research" width="520" /></td>
+    <td width="60%" valign="top"><strong>Adaptive Harness Layer — LLM Gateway</strong><br />Explore a model-agnostic gateway that assigns requests to suitable models and coordinates agent work without unnecessary cost or brittle provider lock-in.<br /><br /><strong>Proposed AI/ML:</strong> Capability-aware LLM routing, task classification, policy-constrained fallback, budget-aware selection and offline evaluation of routing strategies across open-weight and hosted models.<br /><strong>Evaluation:</strong> Task success, cost/quality/latency trade-offs, fallback correctness, routing stability and reliability under synthetic provider failures.</td>
+  </tr>
+</table>
+
+> **Stage:** concept and research planning. Proposed methods and success measures will be assessed against simple baselines before implementation or promotion.
 
 ## Engineering philosophy
 
