@@ -19,6 +19,10 @@ A December 16, 2026 internal benchmark, using one synthetic scenario and a singl
 
 Separate retraining experiments showed sensitivity to the quality of feedback labels, and not all predefined model-promotion checks passed. More varied simulations and independent holdouts are needed before considering real-world use.
 
+## Current research milestone — December 27, 2026
+
+Expanded synthetic policy evaluation now includes multiple fresh seeds, delayed-label behaviour, drift alerts, and champion/challenger rollback scenarios. The later closed simulation passed **9 of 14 reported checks**, leaving five limitations to resolve. This is a bounded simulator result, not a measure of live merchant losses or deployment readiness. Next: validate on independent scenarios, tighten evaluation of false challenges and missed abusive activity, and measure operational latency before promotion.
+
 ## Next experiment
 
 Compare open tabular or representation-learning models with established statistical and gradient-boosted baselines on varied synthetic checkout scenarios. Evaluate calibrated risk, false positives on legitimate shoppers, delayed-label robustness, decision latency and cost. Keep all experiments synthetic and disclose only aggregate metrics.
