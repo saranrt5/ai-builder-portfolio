@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="142" viewBox="0 0 520 142" role="img" aria-label="Adaptive Harness Layer — LLM Gateway — proposed research">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#8ea6c1" stroke-opacity=".08"/></pattern></defs>
+<rect x=".5" y=".5" width="519" height="141" rx="11" fill="#111927" stroke="#2c3d55"/>
+<rect x="316" y="1" width="203" height="140" rx="10" fill="url(#grid)"/>
+<path d="M1 27V8Q1 1 9 1H74" stroke="#83b9ed" stroke-width="3" fill="none"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="20" y="31" fill="#83b9ed" font-size="13" font-weight="700" letter-spacing="1.6">05 / MODEL ROUTING &amp; ORCHESTRATION</text>
+<text x="20" y="66" fill="#f3f6fb" font-size="26" font-weight="700" letter-spacing="-.45">Adaptive Harness</text><text x="20" y="95" fill="#f3f6fb" font-size="26" font-weight="700" letter-spacing="-.45">LLM Gateway</text>
+<text x="20" y="124" fill="#9cafc6" font-size="12" font-weight="600" letter-spacing="1.5">PROPOSED RESEARCH</text></g>
+<g fill="none" stroke="#83b9ed" stroke-width="2"><rect x="337" y="56" width="38" height="26" rx="5" fill="#192c40"/><rect x="390" y="49" width="39" height="40" rx="6" fill="#203346"/><rect x="449" y="18" width="32" height="23" rx="4"/><rect x="449" y="57" width="32" height="23" rx="4"/><rect x="449" y="96" width="32" height="23" rx="4"/><path d="M375 69h15m39 0h10V29h10m-10 40h10m-10 0v39h10"/><circle cx="409" cy="69" r="6" fill="#83b9ed"/><path d="M345 65h22m-22 8h12" stroke-opacity=".65"/></g>
+</svg>
