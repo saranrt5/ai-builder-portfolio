@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="142" viewBox="0 0 520 142" role="img" aria-label="ApexLine — proposed research">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#8ea6c1" stroke-opacity=".08"/></pattern></defs>
+<rect x=".5" y=".5" width="519" height="141" rx="11" fill="#111927" stroke="#2c3d55"/>
+<rect x="316" y="1" width="203" height="140" rx="10" fill="url(#grid)"/>
+<path d="M1 27V8Q1 1 9 1H74" stroke="#f2be7b" stroke-width="3" fill="none"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="20" y="31" fill="#f2be7b" font-size="13" font-weight="700" letter-spacing="1.6">02 / OPTIMIZATION &amp; SURROGATES</text>
+<text x="20" y="80" fill="#f3f6fb" font-size="33" font-weight="700" letter-spacing="-.45">ApexLine</text>
+<text x="20" y="124" fill="#9cafc6" font-size="12" font-weight="600" letter-spacing="1.5">PROPOSED RESEARCH</text></g>
+<g fill="none" stroke="#f2be7b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M337 100Q342 27 381 29L443 22Q473 24 473 51L460 99Q454 109 437 107L395 105Q379 104 381 85L385 64Q389 48 410 64L432 83" stroke-opacity=".5" stroke-width="9"/><path d="M339 99Q347 34 382 34L442 28Q466 28 465 53L455 96Q451 103 436 101L396 99Q385 99 387 85L391 65Q394 55 407 68L430 84" stroke-width="3" stroke-dasharray="6 5"/><circle cx="391" cy="65" r="4" fill="#f2be7b"/><circle cx="465" cy="53" r="4" fill="#f2be7b"/><path d="m421 76 9 8-12-2" stroke-width="2"/></g>
+</svg>
